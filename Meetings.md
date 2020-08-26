@@ -6,6 +6,7 @@
 * Hunter did section 4.
 * James did sections 3.
 * TODO: Review SRS, send SRS, update github wiki, and work on user stories.
+* SRS Doc (WIP): https://docs.google.com/document/d/1B-Fj7TbdpQzmzesQ7CB2CndQFwzwAsWg3YNAeKkaKe8/edit#
 
 
 # [08/24/2020 Monday]
