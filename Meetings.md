@@ -1,5 +1,6 @@
 [Wednesday 08/26/2020]
-Blah blah blah
+* Needs to be open loop system
+
 
 [Monday 08/24/2020 Notes]
 * Patrick will be scrum master 
