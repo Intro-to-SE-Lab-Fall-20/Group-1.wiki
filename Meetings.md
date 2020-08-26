@@ -1,8 +1,8 @@
-[Wednesday 08/26/2020]
+# [Wednesday 08/26/2020]
 * Needs to be open loop system
 
 
-[Monday 08/24/2020 Notes]
+# [Monday 08/24/2020 Notes]
 * Patrick will be scrum master 
 * Will hold Scrum Mon, Wed, Friday 
 * Reviewed documentation 
