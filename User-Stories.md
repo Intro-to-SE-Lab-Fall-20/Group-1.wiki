@@ -1,5 +1,4 @@
 ### User Story 1
-
 Priority: {Low | Medium | High}  
 Risk:  
 Core Feature  
@@ -8,7 +7,6 @@ Sub Stories:
 Task Breakdown:  
 
 ### User Story 2
-
 Priority: {Low | Medium | High}  
 Risk:  
 Core Feature  
@@ -17,7 +15,6 @@ Sub Stories:
 Task Breakdown:  
 
 ### User Story 3
-
 Priority: {Low | Medium | High}  
 Risk:  
 Core Feature  
