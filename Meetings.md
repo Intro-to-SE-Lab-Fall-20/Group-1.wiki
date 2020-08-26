@@ -1,5 +1,11 @@
 # [08/26/2020 Wednesday]
-* Needs to be open loop system
+* Needs to be open-loop system
+* Jointly completed a rough draft of SRS document.
+* Patrick did section 1, part of 2 and 3.
+* David did sections 2 and 3.
+* Hunter did section 4.
+* James did sections 3.
+* TODO: Review SRS, send SRS, update github wiki, and work on user stories.
 
 
 # [08/24/2020 Monday]
