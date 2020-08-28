@@ -1,3 +1,12 @@
+# [08/28/2020 Friday]
+* Worked on user stories and issues
+* Patrick added user story 1, looked at Gmail API, updated readme.
+* David added user story 2, made some basic login issues.
+* James added user story 3, reviewed PR.
+* Hunter added user stories 4 and 5, began looking at Gmail OAuth.
+* **TODO**: Experiment with the Gmail sign-in API.
+
+
 # [08/26/2020 Wednesday]
 * Needs to be open-loop system
 * Jointly completed a rough draft of SRS document.
