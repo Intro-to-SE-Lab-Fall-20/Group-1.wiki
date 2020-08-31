@@ -1,3 +1,9 @@
+# [08/31/2020 Friday]
+* Proofread the SRS and submitted
+* Created issues and todo's for the rest of the week/sprint
+* Patrick worked on Gmail API example.
+* **TODO**: Work on tickets
+
 # [08/28/2020 Friday]
 * Worked on user stories and issues
 * Patrick added user story 1, looked at Gmail API, updated readme.
