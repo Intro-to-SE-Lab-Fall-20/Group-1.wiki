@@ -1,4 +1,4 @@
-# [08/31/2020 Friday]
+# [08/31/2020 Monday]
 * Proofread the SRS and submitted
 * Created issues and todo's for the rest of the week/sprint
 * Patrick worked on Gmail API example.
