@@ -14,24 +14,23 @@
 * David did sections 2 and 3.
 * Hunter did section 4.
 * James did sections 3.
-* TODO: Review SRS, send SRS, update github wiki, and work on user stories.
+* **TODO:** Review SRS, send SRS, update github wiki, and work on user stories.
 * SRS Doc (WIP): https://docs.google.com/document/d/1B-Fj7TbdpQzmzesQ7CB2CndQFwzwAsWg3YNAeKkaKe8/edit#
 
 
 # [08/24/2020 Monday]
-* Patrick will be scrum master 
-* Will hold Scrum Mon, Wed, Friday 
-* Reviewed documentation 
-* Talked about if email was closed network or not 
-* Reaching out to email  
-* Planned for both 
-  * Closed loop: 
-  * React possibly for front end (web or electron) 
-  * SQLLite and Python/JavaScript API 
-  * Blob storage for files 
-* Open Network 
-  * Gmail API (https://developers.google.com/gmail/api) 
-  * React frontend on web 
-* What if we want to link a Yahoo Account? 
-
-* TODO: Wait on email response about closed/open loop. Work on SRS together Wednesday and start making user stories. 
+* Patrick will be scrum master
+* Will hold Scrum Mon, Wed, Friday
+* Reviewed documentation
+* Talked about if email was closed network or not
+* Reaching out to email
+* Planned for both
+  * Closed loop:
+  * React possibly for front end (web or electron)
+  * SQLLite and Python/JavaScript API
+  * Blob storage for files
+* Open Network
+  * Gmail API (https://developers.google.com/gmail/api)
+  * React frontend on web
+* What if we want to link a Yahoo Account?
+* **TODO:** Wait on email response about closed/open loop. Work on SRS together Wednesday and start making user stories. 
