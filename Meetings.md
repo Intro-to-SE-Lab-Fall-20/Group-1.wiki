@@ -1,6 +1,6 @@
 # [09/2/2020 Wednesday]
-* 
-* **TODO**: Work on tickets
+* Attended lab
+* Group update on react and Gmail API.
 
 # [08/31/2020 Monday]
 * Proofread the SRS and submitted
