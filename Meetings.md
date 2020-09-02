@@ -1,3 +1,7 @@
+# [09/2/2020 Wednesday]
+* 
+* **TODO**: Work on tickets
+
 # [08/31/2020 Monday]
 * Proofread the SRS and submitted
 * Created issues and todo's for the rest of the week/sprint
