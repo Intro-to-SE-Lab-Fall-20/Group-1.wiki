@@ -1,3 +1,11 @@
+# [09/8/2020 Wednesday]
+* Attended lab
+* David - made functional login page. Looked into a redirect.
+* Hunter - Going to create some more tickets and start on them.
+* James - Started on email creation page front end. Looked into API.
+* Patrick - Redirects, folder organization, Gmail mail sending functionality.
+* **TODO**: Make seq and class diagrams.
+
 # [09/2/2020 Wednesday]
 * Attended lab
 * Group update on react and Gmail API.
