@@ -1,1 +1,1 @@
-Placeholder text
+https://cdn.discordapp.com/attachments/747535503255142563/754023708191883304/unknown.png
