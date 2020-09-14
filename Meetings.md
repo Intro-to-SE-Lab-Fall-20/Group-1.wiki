@@ -1,3 +1,10 @@
+# [09/14/2020 Monday]
+* David - Planning on working on email paging.
+* Hunter - Going to look into the search bar, having NPM issues at the moment.
+* James - Got front end of email comp made, going to test email sending soon.
+* Patrick - Resized email modal and got HTML display working for emails.
+* **TODO**: Keep working on work items.
+
 # [09/8/2020 Wednesday]
 * Attended lab
 * David - made functional login page. Looked into a redirect.
