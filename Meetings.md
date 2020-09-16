@@ -1,3 +1,11 @@
+# [09/16/2020 Wednesday]
+* Attended lab. Talked about Tavis-CI
+* David - Looked at Gmail API for paging w/ page token.
+* Hunter - Implementing search feature with Gmail API.
+* James - Can send emails now on email page. Looking into attachments.
+* Patrick - Work on merging new branch from master.
+* **TODO**: Keep working on work items.
+
 # [09/14/2020 Monday]
 * David - Planning on working on email paging.
 * Hunter - Going to look into the search bar, having NPM issues at the moment.
