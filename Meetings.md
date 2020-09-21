@@ -1,3 +1,10 @@
+# [09/21/2020 Monday]
+* David - Ran into some problems, working on paging.
+* Hunter - Styled search modal. Still looking into functionality.
+* James - Finished up sending emails branch/issue. PR completed.
+* Patrick - Connected branches and pages. Made new email popup a modal.
+* **TODO**: Keep working on work items.
+
 # [09/16/2020 Wednesday]
 * Attended lab. Talked about Tavis-CI
 * David - Looked at Gmail API for paging w/ page token.
