@@ -3,7 +3,7 @@
 * Hunter - Styled search modal. Still looking into functionality.
 * James - Finished up sending emails branch/issue. PR completed.
 * Patrick - Connected branches and pages. Made new email popup a modal.
-* **TODO**: Keep working on work items.
+* **TODO**: Keep working on work items. Make sprint 3 issues.
 
 # [09/16/2020 Wednesday]
 * Attended lab. Talked about Tavis-CI
