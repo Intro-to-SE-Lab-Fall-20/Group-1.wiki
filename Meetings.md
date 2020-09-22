@@ -4,7 +4,7 @@
 * James - Finished up sending emails branch/issue. PR completed.
 * Patrick - Connected branches and pages. Made new email popup a modal.
 * - We debugged an issue for David testing the last branch.
-* **TODO**: Keep working on work items. Make sprint 3 issues.
+* **TODO**: Keep working on work items. Make sprint 3 issues, talk about presentation topics, TravisCI.
 
 # [09/16/2020 Wednesday]
 * Attended lab. Talked about Tavis-CI
