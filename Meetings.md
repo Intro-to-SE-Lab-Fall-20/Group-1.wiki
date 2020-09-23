@@ -1,3 +1,11 @@
+# [09/23/2020 Wednesday]
+* David - Added scrollable inbox page and refreshing. Added Travis-CI.
+* Hunter - Added some functionality for search. Close to being done.
+* James - Working on attachment emails still. In progress.
+* Patrick - Made milestones for sprint 3 and issues. Will look into scrollbar positioning.
+* - We debugged a message display email bug, added issues.
+* **TODO**: Keep working on work items. 
+
 # [09/21/2020 Monday]
 * David - Ran into some problems, working on paging.
 * Hunter - Styled search modal. Still looking into functionality.
