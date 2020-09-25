@@ -1,3 +1,10 @@
+# [09/25/2020 Friday]
+* David - Got paging working. Created PR and completed it. Working on enhancement.
+* Hunter - Had issues w/ code. Resolved them. Search feature almost ready.
+* James - Attachments are sending now. Close to being done.
+* Patrick - Made a lot of progress on reply emails.
+* **TODO**: Keep working on work items. 
+
 # [09/23/2020 Wednesday]
 * David - Added scrollable inbox page and refreshing. Added Travis-CI.
 * Hunter - Added some functionality for search. Close to being done.
