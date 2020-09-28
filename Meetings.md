@@ -1,4 +1,4 @@
-# [09/28/2020 Friday]
+# [09/28/2020 Monday]
 * David - Working on Travis CI. Trying to look into tests.
 * Hunter - Search working. Buttons being weird. Wrapping stuff up.
 * James - Finished up attachments. Created PR. Creating an enhancement ticket.
