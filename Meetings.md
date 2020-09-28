@@ -1,6 +1,13 @@
+# [09/28/2020 Friday]
+* David - Working on Travis CI. Trying to look into tests.
+* Hunter - Search working. Buttons being weird. Wrapping stuff up.
+* James - Finished up attachments. Created PR. Creating an enhancement ticket.
+* Patrick - Reply emails working now. Need to figure out HTML displays. Will make replyed below.
+* **TODO**: Keep working on work items. 
+
 # [09/25/2020 Friday]
 * David - Got paging working. Created PR and completed it. Working on enhancement.
-* Hunter - Had issues w/ code. Resolved them. Search feature almost ready.
+* Hunter - Had issues w/ code. Resolved them. The search feature almost ready.
 * James - Attachments are sending now. Close to being done.
 * Patrick - Made a lot of progress on reply emails.
 * **TODO**: Keep working on work items. 
