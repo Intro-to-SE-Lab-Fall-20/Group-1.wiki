@@ -1,3 +1,10 @@
+# [09/30/2020 Wednesday]
+* David - No major updates.
+* Hunter - Finished up search bar branch and resetting search. Created a PR.
+* James - Working on PRs.
+* Patrick - Finished up replies issue. Made a PR for it.
+* **TODO**: Keep working on work items. Assign new ones.
+
 # [09/28/2020 Monday]
 * David - Working on Travis CI. Trying to look into tests.
 * Hunter - Search working. Buttons being weird. Wrapping stuff up.
