@@ -1,3 +1,10 @@
+# [10/05/2020 Monday]
+* David - Got travis CI working, made a PR. Merged it. Grabbed page loading.
+* Hunter - Emailed the TA about editing emails. Waiting for response.
+* James - No major change, having exams.
+* Patrick - Working on forwarding issues, almost done with it.
+* **TODO**: Keep working on work items. Ask about "Software Test Plan" bullet point!!!
+
 # [09/30/2020 Wednesday]
 * David - No major updates.
 * Hunter - Finished up search bar branch and resetting search. Created a PR.
