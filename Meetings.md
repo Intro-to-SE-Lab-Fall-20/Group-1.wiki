@@ -1,3 +1,11 @@
+# [10/08/2020 Wednesday]
+* David - Busy with tests. 
+* Hunter - Talked to TA, should have info about 'edit' soon.
+* James - Busy with tests.
+* Patrick - Finished forwarding. Will create PR soon.
+* Talked to TA. Said he would send info about the software test plan. David wants to take lead on testing.
+* **TODO**: Keep working on work items. 
+
 # [10/05/2020 Monday]
 * David - Got travis CI working, made a PR. Merged it. Grabbed page loading.
 * Hunter - Emailed the TA about editing emails. Waiting for response.
