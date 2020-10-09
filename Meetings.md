@@ -1,3 +1,5 @@
+**TODO ON MONDAY: Look over the testing plan.******
+
 # [10/09/2020 Friday]
 * David - Paging issue.
 * Hunter - Same as David. Working on paging.
