@@ -1,4 +1,12 @@
-# [10/08/2020 Wednesday]
+# [10/09/2020 Friday]
+* David - Paging issue.
+* Hunter - Same as David. Working on paging.
+* James - PR for attachment validation. Seems to be working.
+* Patrick - PR for forwarding emails. Need to fix attachments with replies/forwards.
+* Looked at PRs.
+* **TODO**: Keep working on work items. 
+
+# [10/07/2020 Wednesday]
 * David - Busy with tests. 
 * Hunter - Talked to TA, should have info about 'edit' soon.
 * James - Busy with tests.
