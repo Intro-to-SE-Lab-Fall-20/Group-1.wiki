@@ -1,4 +1,12 @@
-**TODO ON MONDAY: Look over the testing plan.******
+**TODO ON Wednesday: Look over the testing plan.******
+
+# [10/12/2020 Monday]
+* David - Worked on paging and got PR in.
+* Hunter - Worked on paging and got PR in.
+* James - Homework. Will grab new issues this week.
+* Patrick - PR for tinyMCE put in for compose and forward and reply.
+* Looked at PRs.
+* **TODO**: Keep working on work items. 
 
 # [10/09/2020 Friday]
 * David - Paging issue.
