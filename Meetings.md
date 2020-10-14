@@ -1,4 +1,10 @@
-**TODO ON Wednesday: Look over the testing plan.******
+# [10/14/2020 Wednesday]
+* David - Resolved PR conflicts. Looked at auto-refresh.
+* Hunter - Found issues with some emails HTML not being rendered. Looking into it, found DOMPurify node module.
+* James - Gonna jump on new issue for attachments.
+* Patrick - Finished PR for TinyMCE. Fixed self-reply bug.
+* Testing plan discussion.
+* **TODO**: Keep working on work items.
 
 # [10/12/2020 Monday]
 * David - Worked on paging and got PR in.
@@ -6,7 +12,7 @@
 * James - Homework. Will grab new issues this week.
 * Patrick - PR for tinyMCE put in for compose and forward and reply.
 * Looked at PRs.
-* **TODO**: Keep working on work items. 
+* **TODO**: Keep working on work items. Look over the testing plan.
 
 # [10/09/2020 Friday]
 * David - Paging issue.
