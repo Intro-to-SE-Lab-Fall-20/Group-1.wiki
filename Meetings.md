@@ -1,3 +1,10 @@
+# [10/16/2020 Friday]
+* David - Autorefresh issue resolved, converted functional component to class component.
+* Hunter - Investigating weird UTF-8 message issues.
+* James - Downloading attachments work and shows them. Found new issue with TinyMCE replies.
+* Patrick - Homework.
+* **TODO**: Keep working on work items.
+
 # [10/14/2020 Wednesday]
 * David - Resolved PR conflicts. Looked at auto-refresh.
 * Hunter - Found issues with some emails HTML not being rendered. Looking into it, found DOMPurify node module.
