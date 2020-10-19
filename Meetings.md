@@ -1,3 +1,10 @@
+# [10/19/2020 Monday]
+* David - AFK in a meeting for work. Made two PRs.
+* Hunter - Did some testing for the extra characters at beginning of emails. Almost done.
+* James - Issues was resolved in latest PR from Patrick.
+* Patrick - Resolved highlighting issues and MIME type.
+* **TODO**: Talk through demo tomorrow at 3pm.
+
 # [10/16/2020 Friday]
 * David - Autorefresh issue resolved, converted functional component to class component.
 * Hunter - Investigating weird UTF-8 message issues.
