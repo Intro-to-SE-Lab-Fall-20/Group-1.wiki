@@ -1,3 +1,7 @@
+# [10/23/2020 Friday]
+* We all updated the class diagrams and user stories.
+* **TODO**: Chill.
+
 # [10/19/2020 Monday]
 * David - AFK in a meeting for work. Made two PRs.
 * Hunter - Did some testing for the extra characters at beginning of emails. Almost done.
