@@ -29,16 +29,13 @@ Risk: High
 Story Points: 5  
 Sub Stories:  
 * As a user I want to be able to click a button to *compose* new emails
-* As a user I want to be able to view and *edit* my drafts so that I may return to writing an email at a later time
-* As a user I want to be able to *send* my finished emails so that others will receive my messages in their inbox
+* As a user I want to be able to *send* my emails so that others will receive my messages in their inbox
 
 Task Breakdown:  
 * Create compose email modal
 * Add button for composing new emails that will display the compose email modal
-* Add tab for viewing previous drafts
 * User should be able to select previous draft and continue where they left off
 * Composing emails should display a modal that allows for the specification of “To”, “Subject”, “Attachments”, and “Message”.
-  * If the user is trying to continue composing a message from a draft, the compose email modal should display with the fields populated with it’s previous information
 * Add a send button to the compose email modal.
 
 Acceptance Testing:
@@ -81,7 +78,6 @@ Sub Stories:
 Task Breakdown:  
 * Add button to give option to upload attachment
 * Allow user to choose file from local file system and attach it to the email
-* Add button that cancels the action of adding an attachment
 * Allow user to remove attachment from email, if one was previously added  
 
 Acceptance Testing:
