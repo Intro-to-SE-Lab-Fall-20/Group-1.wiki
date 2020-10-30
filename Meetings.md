@@ -1,3 +1,11 @@
+# [10/30/2020 Friday]
+* Picked out our upcoming issues and assigned them.
+* **TODO**
+
+# [10/28/2020 Wednesday]
+* We met and discussed the upcoming requirements.
+* **TODO**
+
 # [10/23/2020 Friday]
 * We all updated the class diagrams and user stories.
 * **TODO**: Chill.
