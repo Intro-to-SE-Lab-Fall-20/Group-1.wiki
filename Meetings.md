@@ -1,4 +1,4 @@
-# [11/02/2020 Friday]
+# [11/02/2020 Monday]
 * David - Got the app selection page into PR. Bout to start on testing.
 * Hunter - Going to get on the account page.
 * James - Started on login page. Will link to API soon.
