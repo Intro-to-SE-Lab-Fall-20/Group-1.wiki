@@ -1,3 +1,10 @@
+# [11/02/2020 Friday]
+* David - Got the app selection page into PR. Bout to start on testing.
+* Hunter - Going to get on the account page.
+* James - Started on login page. Will link to API soon.
+* Patrick - Finished API and notes page.
+* **TODO**: Work on items
+
 # [10/30/2020 Friday]
 * Picked out our upcoming issues and assigned them.
 * **TODO**
