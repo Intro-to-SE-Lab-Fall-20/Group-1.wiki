@@ -1,3 +1,10 @@
+# [11/04/2020 Wednesday]
+* David - Planning out API testing.
+* Hunter - Starting on create account.
+* James - Busy with exam. Going to finish login page soon.
+* Patrick - Connected notes page to app selection, put API on AWS server.
+* **TODO**: Work more on items
+
 # [11/02/2020 Monday]
 * David - Got the app selection page into PR. Bout to start on testing.
 * Hunter - Going to get on the account page.
