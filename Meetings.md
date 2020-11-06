@@ -1,3 +1,11 @@
+# [11/06/2020 Friday]
+* David - Implemented more testing with react and travisCI. More to come with selenium.
+* Hunter - Starting on create account page.
+* James - Finished master login page. Created PR.
+* Patrick - Connected notes page to login page and tokens, Will update server.
+* **TODO**: Wrap stuff up.
+
+
 # [11/04/2020 Wednesday]
 * David - Planning out API testing.
 * Hunter - Starting on create account.
